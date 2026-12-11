@@ -35,7 +35,7 @@ submit = st.button("Ask the question")
 if submit:
     response = get_llm_response(input)
     st.subheader("The response is")
-    st.write(response.content)
+    st.write(response)
 
 # if __name__ == "__main__":
 #     demo.launch()
